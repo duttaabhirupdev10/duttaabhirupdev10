@@ -16,10 +16,9 @@ I'm a **fresh graduate** and aspiring **Full Stack Developer**, passionate about
 ---
 
 ### 🚀 Projects I'm Proud Of
-*(Add your key projects here — name, one-line description, and link)*
-- 📘 **[Project Name]** – Short description of what it does
-- 📚 **[Project Name]** – Short description of what it does
-- 📦 **[Project Name]** – Short description of what it does
+- 🍔 **[Restaurant Food App](https://github.com/duttaabhirupdev10/Restaurant_FoodApp)** – A full-featured restaurant management backend API built with Node.js, Express, and MongoDB, featuring JWT authentication, role-based access control, and full CRUD for restaurants, categories, food items, and orders
+- 🏕️ **[Camp](https://github.com/duttaabhirupdev10/Camp)** – A full-stack campground review app built with Node.js, Express, MongoDB, and EJS, featuring user authentication, full CRUD for campgrounds and reviews, image uploads via Cloudinary, and interactive maps via Mapbox
+- 🔐 **[OTP Auth System](https://github.com/duttaabhirupdev10/otp-auth-system)** – A secure authentication backend with Node.js, Express, and MongoDB, featuring JWT access/refresh tokens, email-based OTP verification, cookie-based session handling, and Nodemailer integration
 
 ---
 
