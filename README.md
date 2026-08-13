@@ -75,11 +75,4 @@ I'm a **fresh graduate** and aspiring **Full Stack Developer**, passionate about
 
 ---
 
-## 🧩 LeetCode Stats
-*(Add your LeetCode stats image/badge here)*
 
-- 🏆 Total Problems Solved: *[Add your count]*
-- 🚀 Top Topics: *[Add your top topics]*
-- 📈 Daily Streak: *[Add your streak]*
-
----
