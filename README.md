@@ -70,6 +70,11 @@
 ### 💻 Tech Stack
 
 <p align="center">
+  <b>🧑‍💻 Languages</b><br/>
+  <img src="https://skillicons.dev/icons?i=c,java" />
+</p>
+
+<p align="center">
   <b>⚙️ Backend & Frameworks</b><br/>
   <img src="https://skillicons.dev/icons?i=nodejs,express,js" />
 </p>
@@ -81,7 +86,7 @@
 
 <p align="center">
   <b>🎨 Frontend</b><br/>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,ejs,bootstrap" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ejs,bootstrap" />
 </p>
 
 <p align="center">
