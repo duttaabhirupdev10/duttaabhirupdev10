@@ -36,13 +36,13 @@
 ### 🚀 Projects I'm Proud Of
 
 <table>
+    <tr>
+    <td>🏕️</td>
+    <td><a href="https://github.com/duttaabhirupdev10/Camp_Vista"><b>Camp</b></a><br/>CampVista is a modern, full-stack campground booking and review platform. It connects outdoor enthusiasts with unique camping spots, allowing users to discover, review, and book campgrounds effortlessly. Campground owners can list their properties, manage bookings, and accept direct payments via QR codes.</td>
+  </tr>
   <tr>
     <td>🍔</td>
     <td><a href="https://github.com/duttaabhirupdev10/Restaurant_FoodApp"><b>Restaurant Food App</b></a><br/>A full-featured restaurant management backend API built with Node.js, Express, and MongoDB — featuring JWT authentication, role-based access control, and full CRUD for restaurants, categories, food items, and orders.</td>
-  </tr>
-  <tr>
-    <td>🏕️</td>
-    <td><a href="https://github.com/duttaabhirupdev10/Camp"><b>Camp</b></a><br/>A full-stack campground review app built with Node.js, Express, MongoDB, and EJS — featuring user authentication, full CRUD for campgrounds and reviews, image uploads via Cloudinary, and interactive maps via Mapbox.</td>
   </tr>
   <tr>
     <td>🔐</td>
