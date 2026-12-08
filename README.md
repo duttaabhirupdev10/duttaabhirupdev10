@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=650&lines=Backend+Developer+(Node.js+%7C+Express);Architecting+Scalable+REST+APIs;Database+Design+%7C+MongoDB+%26+SQL;Clean+Code+%7C+Always+Learning+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=2E9EF7&center=true&vCenter=true&width=400&lines=Backend+Developer" alt="Typing SVG" />
 </p>
 
 <p align="center">
