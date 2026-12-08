@@ -128,8 +128,8 @@
   <a href="https://leetcode.com/u/AbhirupDutta/" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
-  <a href="https://www.linkedin.com/in/abhirupdutta10/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://codolio.com/profile/Abhirup_Dutta" target="_blank">
+    <img src="https://img.shields.io/badge/Codolio-FF6B35?style=for-the-badge&logo=code&logoColor=white" />
   </a>
   <a href="mailto:duttaabhirup81@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
