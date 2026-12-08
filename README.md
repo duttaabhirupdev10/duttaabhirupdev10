@@ -1,35 +1,41 @@
-<h1 align="center">Hey there, I'm Abhirup 👋</h1>
-<h3 align="center">Aspiring Full Stack Developer | Node.js • Express • MongoDB • SQL</h3>
-
+<!-- Hero Banner (Upload the generated image above to your repo as banner.png) -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+(MERN);Building+scalable+web+apps;Clean+Code+%7C+Thoughtful+Design;Always+Learning+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="./banner.png" alt="Abhirup - Backend Developer Banner" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=duttaabhirupdev10&label=Profile%20Views&color=2E9EF7&style=flat" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/duttaabhirupdev10?label=Followers&style=flat&color=2E9EF7" alt="Followers" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=650&lines=Backend+Developer+(Node.js+%7C+Express);Architecting+Scalable+REST+APIs;Database+Design+%7C+MongoDB+%26+SQL;Clean+Code+%7C+Always+Learning+%F0%9F%9A%80" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=duttaabhirupdev10&label=Profile%20Views&color=2E9EF7&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/duttaabhirupdev10?label=Followers&style=for-the-badge&color=70A5FD" alt="Followers" />
 </p>
 
 ---
 
 ### 💫 About Me
 
-- 🎓 Fresh graduate, actively seeking **Full Stack Developer** roles
-- 🌱 Passionate about building **scalable web applications** with modern JavaScript technologies
-- 🧠 I love solving real-world problems through clean code, thoughtful system design, and continuous learning
-- 📈 Currently sharpening my **DSA & problem-solving** skills on LeetCode
-- 💬 Ask me about **Node.js, Express, MongoDB, REST APIs**
+<img align="right" width="320" src="https://raw.githubusercontent.com/BEPb/BEPb/master/assets/GitHub.gif" alt="Coding Animation" />
+
+- 🎓 Fresh graduate, actively seeking **Backend Developer** roles
+- ⚙️ Passionate about building **scalable server-side architectures** and **high-performance APIs**
+- 🔐 Focused on secure authentication systems, clean database schemas, and maintainable backend code
+- 📈 Sharpening my **DSA & problem-solving** skills daily on LeetCode
+- 💬 Ask me about **Node.js, Express, MongoDB, SQL, and RESTful APIs**
 - ⚡ Fun fact: I'd rather refactor a function five times than ship messy code once
+
+<br clear="right"/>
 
 ---
 
-### 👨‍💻 What I Do
+### ⚙️ What I Do
 
-- 🔹 Build full-stack web applications using **Node.js** and **Express**
-- 🔹 Develop dynamic, responsive front-ends with modern web technologies
-- 🔹 Work with databases like **MongoDB** and **SQL**
-- 🔹 Design and integrate **RESTful APIs**
-- 🔹 Continuously sharpen problem-solving skills through coding practice
+- 🔹 Architect and build scalable backend services using **Node.js** and **Express**
+- 🔹 Design, document, and secure **RESTful APIs** with JWT, RBAC, and session management
+- 🔹 Model and optimize relational (**MySQL, PostgreSQL**) and NoSQL (**MongoDB**) databases
+- 🔹 Implement reliable server-side workflows, email services, and media handling
+- 🔹 Continuously sharpen algorithmic thinking and **system design** fundamentals
 
 ---
 
@@ -54,16 +60,16 @@
 
 ### 💡 What I'm Working On
 
-- 🔧 Deepening my skills in **Node.js, Express, and MongoDB**
-- 🗄️ Strengthening **SQL and database design** fundamentals
-- 🏗️ Building projects to solidify full-stack development concepts
-- 🧩 Practicing **DSA and problem-solving** on LeetCode
+- 🔧 Deepening my expertise in **Node.js internals, Express middleware, and API security**
+- 🗄️ Strengthening **SQL query optimization** and relational/NoSQL database design
+- 🏗️ Exploring **backend system design**, caching strategies, and scalable architecture patterns
+- 🧩 Practicing **DSA and problem-solving** consistently on LeetCode
 
 ---
 
 ### 🎯 I'm Currently Looking For
 
-📌 **Full Stack Developer roles for fresh graduates**, with a focus on Node.js, Express, MongoDB, and SQL.
+> 📌 **Backend Developer roles for fresh graduates**, focused on **Node.js, Express, MongoDB, and SQL**.
 
 ---
 
@@ -71,12 +77,12 @@
 
 <p align="center">
   <b>🧑‍💻 Languages</b><br/>
-  <img src="https://skillicons.dev/icons?i=c,java" />
+  <img src="https://skillicons.dev/icons?i=js,java,c" />
 </p>
 
 <p align="center">
-  <b>⚙️ Backend & Frameworks</b><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,js" />
+  <b>⚙️ Backend & Runtime</b><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
 
 <p align="center">
@@ -85,13 +91,13 @@
 </p>
 
 <p align="center">
-  <b>🎨 Frontend</b><br/>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ejs,bootstrap" />
+  <b>🛠️ Tools & Platforms</b><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,cloudinary" />
 </p>
 
 <p align="center">
-  <b>🛠️ Tools</b><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,cloudinary" />
+  <b>🎨 Frontend Familiarity</b><br/>
+  <img src="https://skillicons.dev/icons?i=html,css,ejs,bootstrap" />
 </p>
 
 ---
@@ -130,4 +136,9 @@
   </a>
 </p>
 
-<p align="center"><i>Thanks for visiting my profile — let's build something great together! 🚀</i></p>
+<p align="center"><i>Thanks for visiting my profile — let's build scalable systems together! 🚀</i></p>
+
+<!-- Wave Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,50:2E9EF7,100:70A5FD&height=100&section=footer" width="100%" />
+</p>
