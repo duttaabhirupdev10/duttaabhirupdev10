@@ -14,7 +14,7 @@
 
 ---
 
-### 💫 About Me
+### 💫 About Me:
 
 <img align="right" width="320" src="https://raw.githubusercontent.com/BEPb/BEPb/master/assets/GitHub.gif" alt="Coding Animation" />
 
